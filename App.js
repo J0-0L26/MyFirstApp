@@ -5,6 +5,7 @@ export default function App() {
   return (
     <View style={styles.container}>
       <Text style={styles.text}>Hello from my first React Native app!</Text>
+      \<Text>Adding this to test</Text>
     </View>
   );
 }
